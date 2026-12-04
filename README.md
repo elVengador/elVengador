@@ -5,9 +5,13 @@ I use to work on Js Stack (Backend, Frontend, UX, QA, DevOps, AI, CRO), or switc
 Currently I'm looking for a remote job (EST) or collaborate with projects with high impact. Contact me here: 📭 dev.jimynicanor@gmail.com
 
 ## 🚀 Products
+- [jimynicanor-v3](https://jimynicanor.com): Third version of my personal web page + blog + languages [Nov 2025]
+- [jimynicanor-v2](https://v2.jimynicanor.com): Second version of my personal web page with blog integrated [Nov 2025]
+- [Royal Palace v4](https://royal-palace.jimynicanor.com) & [v3.1](https://royal-palace-v3-1.vercel.app): Refactored to enable embed components as tools into notes [Mar 2024 - Dec 2025]
+- [jimynicanor-v1](https://v1.jimynicanor.com): First version of my personal web page [Dec 2023]
 - [Royal Palace](https://github.com/elVengador/royal-palace): Notes organized, offline, mdx, exportable, storybook, clean arquitecture [Feb 2023]
 - [Palace App](https://palace-app.vercel.app): PWA Note taking app v2 with markdown, dark mode, storybook, clean arquitecture ([repo](https://github.com/elVengador/palace-app)) [Apr 2022]
-- [Simple Notes](https://notes-app-frontend-fawn.vercel.app/): small sentences organizer with tag and protected with authorization (JWT)([Backend](https://github.com/elVengador/simple-notes-backend))([Frontend](https://github.com/elVengador/simple-notes-frontend)) [Jan 2021]
+- [Simple Notes](https://notes-app-frontend-fawn.vercel.app): small sentences organizer with tag and protected with authorization (JWT)([Backend](https://github.com/elVengador/simple-notes-backend))([Frontend](https://github.com/elVengador/simple-notes-frontend)) [Jan 2021]
 
 ## 📦 Demos
 - [mvp-global-game-jam-2026](https://github.com/elVengador/mvp-global-game-jam-2026) "el conflicto" game with littleJs engine, story: "a user shoud fight with its inside conflicts to be free" [Jan 2026]
