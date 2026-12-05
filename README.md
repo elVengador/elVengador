@@ -5,7 +5,8 @@ I use to work on Js Stack (Backend, Frontend, UX, QA, DevOps, AI, CRO), or switc
 Currently I'm looking for a remote job (EST) or collaborate with projects with high impact. Contact me here: 📭 dev.jimynicanor@gmail.com
 
 ## 🚀 Products
-- [ev-component-library-v3](https://ev-component-library.jimynicanor.com/) Rearchitecture lightweight components just with `tailwind` + `tw-merge` + `clsx` 👌  [May 2025]
+- [looky](https://looky.evste.com) Barbershop Booking System (Demo Coming Soon) [Jul 2026]
+- [ev-component-library-v3](https://ev-component-library.jimynicanor.com) Rearchitecture lightweight components just with `tailwind` + `tw-merge` + `clsx` 👌  [May 2025]
 - [jimynicanor-v3](https://jimynicanor.com): Third version of my personal web page + blog + languages [Nov 2025]
 - [jimynicanor-v2](https://v2.jimynicanor.com): Second version of my personal web page with blog integrated [Nov 2025]
 - [Royal Palace v4](https://royal-palace.jimynicanor.com) & [v3.1](https://royal-palace-v3-1.vercel.app): Refactored to enable embed components as tools into notes [Mar 2024 - Dec 2025]
@@ -17,14 +18,14 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 - [Simple Notes](https://notes-app-frontend-fawn.vercel.app): small sentences organizer with tag and protected with authorization (JWT)([Backend](https://github.com/elVengador/simple-notes-backend))([Frontend](https://github.com/elVengador/simple-notes-frontend)) [Jan 2021]
 
 ## 📦 Demos
-- [mvp-global-game-jam-2026](https://github.com/elVengador/mvp-global-game-jam-2026) "el conflicto" game with littleJs engine, story: "a user shoud fight with its inside conflicts to be free" [Jan 2026]
+- [mvp-global-game-jam-2026](https://github.com/elVengador/mvp-global-game-jam-2026): game "a user shoud fight with its inside conflicts to be free" implemented with LittleJs [Jan 2026]
 - [mvp-lets-rock](https://github.com/elVengador/mvp-lets-rock) Todo organizer for day to day [May 2024]
 - [mvp-infinity-random-loop](https://github.com/elVengador/mvp-infinity-random-loop) Practice repetitive tasks with custom flashcards [Jan 2024]
 - [Frontend Core](https://github.com/elVengador/core-app) Frontend common functions organized by clean architecture [Dec 2023]
 - [Backend Core](https://github.com/elVengador/core-api) Backend common functions organized by clean architecture [Dec 2023]
 
 ## 🔥 Challenges
-- [challenge-mars-rover-kata-TDD](https://github.com/elVengador/challenge-mars-rover-kata-TDD) TDD-driven implementation focusing on functional principles, immutability, and tests as living documentation [Jan 2026]
+- [challenge-mars-rover-kata-TDD](https://github.com/elVengador/challenge-mars-rover-kata-TDD) TDD-driven implementation (functional, immutability, & tests as documentation) [Jan 2026]
 - [challenge-frontend-apply-digital](https://github.com/elVengador/challenge-frontend-apply-digital) game store integrating API [demo](https://frontend-technical-test-apply-digit.vercel.app/) [Oct 2025]
 - [challenge-pencil-bar](https://github.com/elVengador/challenge-pencil-bar) clean components composition (React) [Mar 2024]
 - [challenge-kimche](https://github.com/elVengador/challenge-kimche): Country searcher implementation (React+Testing) [May 2022]
@@ -33,7 +34,7 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 - [challenge-hacker-news](https://github.com/elVengador/challenge-hacker-news): Fetch data from HN + infinite scroll + testing ([demo](https://dainty-rabanadas-77bfd0.netlify.app/)) [Mar 2022]
 
 ## 🔎 Spikes
-- [spike-keystatic](https://github.com/elVengador/spike-keystatic): Researching headeless CMS to develop simple pages with dynamic content, this is an alternative to avoid the borred Wordpress [Jul 2026]
+- [spike-keystatic](https://github.com/elVengador/spike-keystatic): Researching headeless CMS to develop pages with dynamic content & avoid the borred Wordpress [Jul 2026]
 - [spike-git-inspector-mcp](https://github.com/elVengador/spike-git-inspector-mcp): A lightweight Git status showcase over a path using client and server MCP. [Jun 2026]
 - [spike-vue-and-nuxt](https://github.com/elVengador/spike-vue-and-nuxt): Explore vue & nuxt to learn the common patterns: render, interpolation, composition, components, etc [Apr 2026]
 - [spike-board](https://github.com/elVengador/spike-board): Explore interactjs & perfect-freehand to build a board [May 2025]
@@ -58,3 +59,5 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 
 ## 🤝 Participate on Open Source
 - [Can not see animation on safari 13 on Rive](https://github.com/rive-app/rive-react/pull/146) Fix: matchMedia add event listener for safari 13 and older versions [Dec 2022]
+- [feature request in telegram](https://github.com/telegramdesktop/tdesktop/issues/10508) Play .mkv videos in telegram without download [Mar 2021]
+
