@@ -38,7 +38,7 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 ## 🔎 Spikes
 - [spike-keystatic](https://github.com/elVengador/spike-keystatic): Researching headeless CMS to develop pages with dynamic content & avoid the borred Wordpress [Jul 2026]
 - [spike-git-inspector-mcp](https://github.com/elVengador/spike-git-inspector-mcp): A lightweight Git status showcase over a path using client and server MCP. [Jun 2026]
-- [spike-vue-and-nuxt](https://github.com/elVengador/spike-vue-and-nuxt): Explore vue & nuxt to learn the common patterns: render, interpolation, composition, components, etc [Apr 2026]
+- [spike-vue-and-nuxt](https://github.com/elVengador/spike-vue-and-nuxt): Explore vue & nuxt to learn the common patterns to solve tech challenge [Apr 2026]
 - [spike-board](https://github.com/elVengador/spike-board): Explore interactjs & perfect-freehand to build a board [May 2025]
 - [spike-mdx-internals](https://github.com/elVengador/spike-mdx-internals): Exploratory PoC to modify mdx (mdx -> tree -> change -> mdx) [Nov 2024]
 - [spike-render-sprites](https://github.com/elVengador/spike-render-sprites): R&D sprite animation system with canvas [Oct 2024]
