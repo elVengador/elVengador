@@ -62,7 +62,7 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 ## 📝 Writing
 - [Solving Data Sync Across Devices on an Offline App](https://jimynicanor.com/blog/deep-dives/powerful-merge-tool) -> [demo](https://royal-palace.jimynicanor.com/tools/diff)
 - [It Started with 144.75kb: The War Against a Silent Performance Killer](https://jimynicanor.com/blog/projects/ev-forge-icons)
-- [Scaling Myself: Why I Deconstructed My App into an Ecosystem | Note-taking app v4](https://v2.jimynicanor.com/blog/projects/private-ecosystem/)
+- [Scaling Myself: Why I Deconstructed My App into an Ecosystem | Note-taking app v4](https://jimynicanor.com/blog/projects/private-ecosystem/)
 
 ## 🤝 Participate on Open Source
 - [Can not see animation on safari 13 on Rive](https://github.com/rive-app/rive-react/pull/146) Fix: matchMedia add event listener for safari 13 and older versions [Dec 2022]
