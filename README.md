@@ -6,9 +6,11 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 
 ## 🚀 Products
 - [looky](https://looky.evste.com) Barbershop Booking System (Demo Coming Soon) [Jul 2026]
+- [CIIS](https://looky.evste.com) Management and Intelligence for Law Firms ([Demo](https://ciis.jimynicanor.com)) [Jul 2026]
 - [ev-component-library-v3](https://ev-component-library.jimynicanor.com) Rearchitecture lightweight components just with `tailwind` + `tw-merge` + `clsx` 👌  [May 2025]
 - [jimynicanor-v3](https://jimynicanor.com): Third version of my personal web page + blog + languages [Nov 2025]
 - [jimynicanor-v2](https://v2.jimynicanor.com): Second version of my personal web page with blog integrated [Nov 2025]
+- [evidence-board](https://evidence-board.jimynicanor.com): Simple board to explain ideas [Oct 2025]
 - [Royal Palace v4](https://royal-palace.jimynicanor.com) & [v3.1](https://royal-palace-v3-1.vercel.app): Refactored to enable embed components as tools into notes [Mar 2024 - Dec 2025]
 - [ev-component-library-v2](https://github.com/elVengador/ev-component-library-v2) Resuable, maintanable and testeable components using `react-aria` & `react-stately` [Jun 2024]
 - [jimynicanor-v1](https://v1.jimynicanor.com): First version of my personal web page [Dec 2023]
@@ -18,7 +20,7 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 - [Simple Notes](https://notes-app-frontend-fawn.vercel.app): small sentences organizer with tag and protected with authorization (JWT)([Backend](https://github.com/elVengador/simple-notes-backend))([Frontend](https://github.com/elVengador/simple-notes-frontend)) [Jan 2021]
 
 ## 📦 Demos
-- [mvp-global-game-jam-2026](https://github.com/elVengador/mvp-global-game-jam-2026): game "a user shoud fight with its inside conflicts to be free" implemented with LittleJs [Jan 2026]
+- [mvp-global-game-jam-2026](https://github.com/elVengador/mvp-global-game-jam-2026): 2D Platformer game "el conficto" with LittleJs ([demo](https://ggj2026.jimynicanor.com)) [Jan 2026]
 - [mvp-lets-rock](https://github.com/elVengador/mvp-lets-rock) Todo organizer for day to day [May 2024]
 - [mvp-infinity-random-loop](https://github.com/elVengador/mvp-infinity-random-loop) Practice repetitive tasks with custom flashcards [Jan 2024]
 - [Frontend Core](https://github.com/elVengador/core-app) Frontend common functions organized by clean architecture [Dec 2023]
@@ -26,9 +28,9 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 
 ## 🔥 Challenges
 - [challenge-mars-rover-kata-TDD](https://github.com/elVengador/challenge-mars-rover-kata-TDD) TDD-driven implementation (functional, immutability, & tests as documentation) [Jan 2026]
-- [challenge-frontend-apply-digital](https://github.com/elVengador/challenge-frontend-apply-digital) game store integrating API [demo](https://frontend-technical-test-apply-digit.vercel.app/) [Oct 2025]
+- [challenge-frontend-apply-digital](https://github.com/elVengador/challenge-frontend-apply-digital) game store integrating API [demo](https://frontend-technical-test-apply-digit.vercel.app) [Oct 2025]
 - [challenge-pencil-bar](https://github.com/elVengador/challenge-pencil-bar) clean components composition (React) [Mar 2024]
-- [challenge-kimche](https://github.com/elVengador/challenge-kimche): Country searcher implementation (React+Testing) [May 2022]
+- [challenge-kimche](https://github.com/elVengador/challenge-kimche): Country searcher implementation (React+Testing) ([demo](https://kimche-challenge-rho.vercel.app/)) [May 2022]
 - [100DaysCssChallenge](https://github.com/elVengador/100DaysCssChallenge) [Apr 2022]
 - [challenge-rimac](https://github.com/elVengador/challenge-rimac): Implement UI of landing page [Apr 2022]
 - [challenge-hacker-news](https://github.com/elVengador/challenge-hacker-news): Fetch data from HN + infinite scroll + testing ([demo](https://dainty-rabanadas-77bfd0.netlify.app/)) [Mar 2022]
