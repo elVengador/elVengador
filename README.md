@@ -6,7 +6,7 @@ Currently I'm looking for a remote job (EST) or collaborate with projects with h
 
 ## 🚀 Products
 - [Looky](https://looky.evste.com) Barbershop Booking System (Demo Coming Soon) [Jul 2026]
-- [CIIS](https://looky.evste.com) Management and Intelligence for Law Firms [Demo](https://ciis.jimynicanor.com) [Jul 2026]
+- [CIIS](https://looky.evste.com) Management and Intelligence for Law Firms [Demo](https://ciis.jimynicanor.com) [Jun 2026]
 - [ev-component-library-v3](https://ev-component-library.jimynicanor.com) Rearchitecture lightweight components just with `tailwind` + `tw-merge` + `clsx` 👌  [May 2025]
 - [jimynicanor v3](https://jimynicanor.com): Third version of my personal web page + blog + languages [Nov 2025]
 - [jimynicanor v2](https://v2.jimynicanor.com): Second version of my personal web page with blog integrated [Nov 2025]
