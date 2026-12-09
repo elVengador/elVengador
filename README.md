@@ -1,5 +1,6 @@
 <h1>Hi, my name is Jimy 🫡</h1>
-A software engineer who takes ownership to build UX-driven solutions. Experienced in `MVPs`, `PWAs`, `APIs`, `Design Systems`, and `AI agents`.
+
+A software engineer who takes ownership to build UX-driven solutions. Experienced in **MVPs**, **PWAs**, **APIs**, **Design Systems**, and **AI agents**.
 I use to work on Js Stack (Backend, Frontend, UX, QA, DevOps, AI, CRO), or switch to another technologies based on the requirements like Go, Rust, Java or DotNet
 
 Open to EST remote opportunities and impactful collaborations. Feel free to contact me here: 📭 dev.jimynicanor@gmail.com
